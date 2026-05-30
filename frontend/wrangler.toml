@@ -1,0 +1,9 @@
+name = "civictrack-frontend"
+pages_build_output_dir = "./dist"
+compatibility_date = "2024-05-30"
+
+[vars]
+# Default build-time/runtime environment variables for Pages.
+# Note: In Cloudflare Pages, these environment variables are injected into the build environment.
+# You can override this in the Cloudflare Dashboard under Settings -> Environment Variables.
+VITE_API_BASE_URL = "https://api.civictrack.org/api"
